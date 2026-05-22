@@ -15,9 +15,11 @@ has_many comments
 
 ## Posts
 title:string [present]
-body:string [present]
+body:text [present]
 belongs_to user
+has_many comments
 
 ## Comments
-text:string [present]
+body:text [present]
 belongs_to user
+belongs_to post
